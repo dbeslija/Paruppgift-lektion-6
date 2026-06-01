@@ -1,5 +1,6 @@
 const namn = "Emma";
 const greeting = "God kväll";
+console.log(greeting + " " + namn);
 let tal1 = 5;
 let tal2 = 10;
 let summa = tal1 + tal2;
